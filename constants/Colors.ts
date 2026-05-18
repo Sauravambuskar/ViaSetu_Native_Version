@@ -1,0 +1,41 @@
+const tintColorLight = '#0A3A5E';
+const tintColorDark = '#54F6D4';
+
+export const Colors = {
+  light: {
+    text: '#0A3A5E',
+    textSecondary: '#3F7A9D',
+    background: '#FFFFFF',
+    surface: '#F8FAFC',
+    tint: tintColorLight,
+    icon: '#3F7A9D',
+    tabIconDefault: '#94A3B8',
+    tabIconSelected: tintColorLight,
+    border: '#E2E8F0',
+    primary: '#0A3A5E',
+    primaryDark: '#052236',
+    accent: '#54F6D4',
+    success: '#54F6D4',
+    successBackground: '#E6FFF9',
+    info: '#6DCFDE',
+    infoBackground: '#E0F8FB',
+  },
+  dark: {
+    text: '#FFFFFF',
+    textSecondary: '#6DCFDE',
+    background: '#052236',
+    surface: '#0A3A5E',
+    tint: tintColorDark,
+    icon: '#6DCFDE',
+    tabIconDefault: '#3F7A9D',
+    tabIconSelected: tintColorDark,
+    border: '#3F7A9D',
+    primary: '#54F6D4',
+    primaryDark: '#2DBCA0',
+    accent: '#54F6D4',
+    success: '#54F6D4',
+    successBackground: '#064233',
+    info: '#6DCFDE',
+    infoBackground: '#0C4B59',
+  },
+};
